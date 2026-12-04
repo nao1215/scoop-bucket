@@ -1,0 +1,48 @@
+{
+    "version": "0.1.5",
+    "description": "A streaming-site game with succubus VTubers for web browsers, Windows, macOS, and Linux",
+    "homepage": "https://nao1215.github.io/succubus-live/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/succubus-live/releases/download/v0.1.5/succubus-live_windows-amd64.zip",
+            "hash": "2ea755ed9a6e8c6bdf91653a79a6e7833d8fe26726872eb810575680f1d9ef92",
+            "extract_dir": "succubus-live_windows-amd64"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/succubus-live/releases/download/v0.1.5/succubus-live_windows-arm64.zip",
+            "hash": "7758ca0439a5739a06e20a7ea7c5539343bb32a6faab32a4412f4a9fd03b416e",
+            "extract_dir": "succubus-live_windows-arm64"
+        }
+    },
+    "bin": [
+        [
+            "gozen-player.exe",
+            "succubus-live"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "gozen-player.exe",
+            "Succubus Live"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/nao1215/succubus-live"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/succubus-live/releases/download/v$version/succubus-live_windows-amd64.zip",
+                "extract_dir": "succubus-live_windows-amd64"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/succubus-live/releases/download/v$version/succubus-live_windows-arm64.zip",
+                "extract_dir": "succubus-live_windows-arm64"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

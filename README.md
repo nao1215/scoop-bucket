@@ -1,42 +1,40 @@
-# Scoop Bucket Template
+# scoop-bucket
 
-<!-- Uncomment the following line after replacing placeholders -->
-<!-- [![Tests](https://github.com/<username>/<bucketname>/actions/workflows/ci.yml/badge.svg)](https://github.com/<username>/<bucketname>/actions/workflows/ci.yml) [![Excavator](https://github.com/<username>/<bucketname>/actions/workflows/excavator.yml/badge.svg)](https://github.com/<username>/<bucketname>/actions/workflows/excavator.yml) -->
+[![Tests](https://github.com/nao1215/scoop-bucket/actions/workflows/ci.yml/badge.svg)](https://github.com/nao1215/scoop-bucket/actions/workflows/ci.yml) [![Install](https://github.com/nao1215/scoop-bucket/actions/workflows/install.yml/badge.svg)](https://github.com/nao1215/scoop-bucket/actions/workflows/install.yml) [![Excavator](https://github.com/nao1215/scoop-bucket/actions/workflows/excavator.yml/badge.svg)](https://github.com/nao1215/scoop-bucket/actions/workflows/excavator.yml)
 
-Template bucket for [Scoop](https://scoop.sh), the Windows command-line installer.
-
-## How do I use this template?
-
-1. Generate your own copy of this repository with the "Use this template"
-   button.
-2. Allow all GitHub Actions:
-   - Navigate to `Settings` - `Actions` - `General` - `Actions permissions`.
-   - Select `Allow all actions and reusable workflows`.
-   - Then `Save`.
-3. Workflow permissions:
-   - Navigate to `Settings` - `Actions` - `General` - `Workflow permissions`.
-   - Ensure `Read repository contents and packages permissions` is selected.
-   - Then `Save`.
-4. Document the bucket in `README.md`.
-5. Replace the placeholder repository string in `bin/auto-pr.ps1`.
-6. Create new manifests by copying `bucket/app-name.json.template` to
-   `bucket/<app-name>.json`.
-7. Commit and push changes.
-8. If you'd like your bucket to be indexed on `https://scoop.sh`, add the
-   topic `scoop-bucket` to your repository.
-
-## How do I install these manifests?
-
-After manifests have been committed and pushed, run the following:
+A [Scoop](https://scoop.sh) bucket for nao1215's tools, apps and games on Windows.
 
 ```pwsh
-scoop bucket add <bucketname> https://github.com/<username>/<bucketname>
-scoop install <bucketname>/<manifestname>
+scoop bucket add nao1215 https://github.com/nao1215/scoop-bucket
 ```
 
-## How do I contribute new manifests?
+```pwsh
+scoop install nao1215/rosier
+```
 
-To make a new manifest contribution, please read the [Contributing
-Guide](https://github.com/ScoopInstaller/.github/blob/main/.github/CONTRIBUTING.md)
-and [App Manifests](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests)
-wiki page.
+## Apps
+
+| App | What it is |
+|:--|:--|
+| [rosier](https://github.com/nao1215/rosier) | Fast viewer for huge folders of pictures and videos |
+| [sqly](https://github.com/nao1215/sqly) | SQL against CSV, TSV, JSON, Excel and more, from a shell |
+| [gup](https://github.com/nao1215/gup) | Updates the binaries installed with `go install` |
+| [jsonize](https://github.com/nao1215/jsonize) | JSON from command output, files and arguments (`jz`) |
+| [truss](https://github.com/nao1215/truss) | Image toolkit for the command line |
+| [atago](https://github.com/nao1215/atago) | Tests command line behaviour from plain YAML |
+| [himorime](https://github.com/nao1215/himorime) | Performance budgets for command line tools from plain YAML |
+| [gomagi](https://github.com/nao1215/gomagi) | Mutation testing for Go |
+| [embargo](https://github.com/nao1215/embargo) | Masks secrets and personal data in logs, JSON and text |
+| [jose](https://github.com/nao1215/jose) | JOSE (JWT, JWS, JWE, JWK) on the command line |
+| [iso8583tool](https://github.com/nao1215/iso8583tool) | Inspects ISO 8583 payment messages |
+| [mobilepkg](https://github.com/nao1215/mobilepkg) | Inspects APK, AAB and IPA packages |
+| [omokage](https://github.com/nao1215/omokage) | Measures how closely writing matches an author's style |
+| [onionscan](https://github.com/nao1215/onionscan) | Investigates sites on the Dark Web |
+| [block](https://github.com/nao1215/block) | Toolchain manager for blockchain development |
+| [career](https://github.com/nao1215/career) | Résumé and CV as PDF from one YAML file |
+| [readme-showcase](https://github.com/nao1215/action-readme-showcase) | Showcase of your repositories for a profile README |
+| [gozen](https://github.com/nao1215/gozen) | Makes 2D games from YAML |
+| [bsky](https://github.com/nao1215/social-terminal-clients), [msky](https://github.com/nao1215/social-terminal-clients), [mstdn](https://github.com/nao1215/social-terminal-clients), [nstr](https://github.com/nao1215/social-terminal-clients) | Bluesky, Misskey, Mastodon and Nostr in the terminal |
+| [rabbitrun](https://github.com/nao1215/rabbitrun), [lottery6](https://github.com/nao1215/lottery6), [succubus-live](https://github.com/nao1215/succubus-live) | Games |
+
+Each app is updated within a few hours of its release: the Excavator workflow reads the latest GitHub release and its `checksums.txt`.

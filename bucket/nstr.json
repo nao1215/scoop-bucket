@@ -1,0 +1,26 @@
+{
+    "version": "0.21.0",
+    "description": "Nostr client for the terminal, with pictures and videos inline.",
+    "homepage": "https://nao1215.github.io/social-terminal-clients/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/social-terminal-clients/releases/download/v0.21.0/nstr-v0.21.0-x86_64-pc-windows-msvc.zip",
+            "hash": "313898815e6a25188718db9eb12e4652e748dc56e01003caf852343c2e25b85d"
+        }
+    },
+    "bin": "nstr.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/social-terminal-clients"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/social-terminal-clients/releases/download/v$version/nstr-v$version-x86_64-pc-windows-msvc.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

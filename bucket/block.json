@@ -1,0 +1,33 @@
+{
+    "version": "0.8.0",
+    "description": "A reproducible toolchain manager for blockchain development.",
+    "homepage": "https://nao1215.github.io/block/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/block/releases/download/v0.8.0/block_0.8.0_windows_amd64.zip",
+            "hash": "628c71da7f9b928266a4282ea5c48b60c931adb239334285c604d20fd239773e"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/block/releases/download/v0.8.0/block_0.8.0_windows_arm64.zip",
+            "hash": "2899fb8266efd3a98cc5a93d8fa445fe29f73954a7bd8d385c01e4df56c2eaef"
+        }
+    },
+    "bin": "block.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/block"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/block/releases/download/v$version/block_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/block/releases/download/v$version/block_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

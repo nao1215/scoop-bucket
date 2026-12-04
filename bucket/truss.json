@@ -1,0 +1,26 @@
+{
+    "version": "0.28.1",
+    "description": "Rust image toolkit for CLI, HTTP, and WASM with signed URLs, SSRF protection, and WebP/SVG support.",
+    "homepage": "https://nao1215.github.io/truss/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/truss/releases/download/v0.28.1/truss-v0.28.1-x86_64-pc-windows-msvc.zip",
+            "hash": "c3082715a62b194cfaaad0f871d2c5cd45971ff74bbda409c86ebc46ac05d145"
+        }
+    },
+    "bin": "truss.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/truss"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/truss/releases/download/v$version/truss-v$version-x86_64-pc-windows-msvc.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

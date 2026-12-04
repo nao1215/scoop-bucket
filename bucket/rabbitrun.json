@@ -1,0 +1,33 @@
+{
+    "version": "0.3.2",
+    "description": "A runner game with anime girls for Windows, macOS, Linux, and web browsers",
+    "homepage": "https://nao1215.github.io/rabbitrun/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/rabbitrun/releases/download/v0.3.2/rabbitrun_0.3.2_windows_amd64.zip",
+            "hash": "7db1346b1d4803e072fc5eb666c7f8c2548adc737b6d39e20ce4088ad5a82dfc"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/rabbitrun/releases/download/v0.3.2/rabbitrun_0.3.2_windows_arm64.zip",
+            "hash": "420220b21660a51a6c97ed782581dcf43562d49c304839383e0dbda9d19e4992"
+        }
+    },
+    "bin": "rabbitrun.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/rabbitrun"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/rabbitrun/releases/download/v$version/rabbitrun_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/rabbitrun/releases/download/v$version/rabbitrun_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

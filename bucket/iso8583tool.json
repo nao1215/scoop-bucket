@@ -1,0 +1,33 @@
+{
+    "version": "0.9.0",
+    "description": "Command-line tool for debugging and inspecting ISO 8583 payment messages.",
+    "homepage": "https://github.com/nao1215/iso8583tool",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/iso8583tool/releases/download/v0.9.0/iso8583tool_0.9.0_windows_amd64.zip",
+            "hash": "fa269e242c8ace9268bee92c42fa5cbdfcd79c3c6a225923475c84f671b47703"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/iso8583tool/releases/download/v0.9.0/iso8583tool_0.9.0_windows_arm64.zip",
+            "hash": "895bfead1a92c1016ad388fab3c07b180e055c2afc7fa80fe8b5d2dfdda91977"
+        }
+    },
+    "bin": "iso8583tool.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/iso8583tool"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/iso8583tool/releases/download/v$version/iso8583tool_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/iso8583tool/releases/download/v$version/iso8583tool_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

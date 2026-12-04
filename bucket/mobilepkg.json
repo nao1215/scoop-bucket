@@ -1,0 +1,33 @@
+{
+    "version": "0.6.0",
+    "description": "Go library and CLI for inspecting mobile app packages (APK, XAPK, APKS, AAB, IPA), extracting metadata, signing info, diffs, and security findings in one step.",
+    "homepage": "https://github.com/nao1215/mobilepkg",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/mobilepkg/releases/download/v0.6.0/mobilepkg_0.6.0_windows_amd64.zip",
+            "hash": "e505eb150b3da93040c5eff4d0d781b9cbe340edb700a9d0d7ed9c15a0158344"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/mobilepkg/releases/download/v0.6.0/mobilepkg_0.6.0_windows_arm64.zip",
+            "hash": "c5d770035d52c5ac213ccdb1f025a3c304598144b7505e256d73869724944664"
+        }
+    },
+    "bin": "mobilepkg.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/mobilepkg"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/mobilepkg/releases/download/v$version/mobilepkg_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/mobilepkg/releases/download/v$version/mobilepkg_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

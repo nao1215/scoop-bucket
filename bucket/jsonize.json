@@ -1,0 +1,33 @@
+{
+    "version": "0.10.0",
+    "description": "jsonize(jz) - Make JSON from command output, files and arguments, for the next command in a pipeline.",
+    "homepage": "https://nao1215.github.io/jsonize/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/jsonize/releases/download/v0.10.0/jsonize_0.10.0_windows_amd64.zip",
+            "hash": "8a9ba0d9760509477e1c95d8fecffbc8a2b1dfa2c6a493517c4d5638a6477834"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/jsonize/releases/download/v0.10.0/jsonize_0.10.0_windows_arm64.zip",
+            "hash": "2249097902a058cc05f98dfdf8b9fe614efcea7540666bab2120211e16f207f5"
+        }
+    },
+    "bin": "jz.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/jsonize"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/jsonize/releases/download/v$version/jsonize_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/jsonize/releases/download/v$version/jsonize_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

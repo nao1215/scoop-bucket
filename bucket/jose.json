@@ -1,0 +1,33 @@
+{
+    "version": "0.6.0",
+    "description": "CLI tool for JOSE (JSON Object Signing and Encryption)",
+    "homepage": "https://github.com/nao1215/jose",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/jose/releases/download/v0.6.0/jose_0.6.0_windows_amd64.zip",
+            "hash": "8daafb45b42274ada06970dd35e9a152e69fc8c663ddb7a54a9e21e0fd0d58d9"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/jose/releases/download/v0.6.0/jose_0.6.0_windows_arm64.zip",
+            "hash": "cc1d625a91de0ef19f85e4801a9ade6f3d4605cbd9ce9ea6ea5a88719f640ff2"
+        }
+    },
+    "bin": "jose.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/jose"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/jose/releases/download/v$version/jose_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/jose/releases/download/v$version/jose_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

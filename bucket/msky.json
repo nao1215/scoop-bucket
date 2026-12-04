@@ -1,0 +1,26 @@
+{
+    "version": "0.21.0",
+    "description": "Misskey client for the terminal, with pictures and videos inline.",
+    "homepage": "https://nao1215.github.io/social-terminal-clients/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/social-terminal-clients/releases/download/v0.21.0/msky-v0.21.0-x86_64-pc-windows-msvc.zip",
+            "hash": "f664c8641a4f486262ff481e882fa8fbdc067d2a2413fbbe143ccdda38fcd284"
+        }
+    },
+    "bin": "msky.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/social-terminal-clients"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/social-terminal-clients/releases/download/v$version/msky-v$version-x86_64-pc-windows-msvc.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

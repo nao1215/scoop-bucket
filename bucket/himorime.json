@@ -1,0 +1,33 @@
+{
+    "version": "0.6.1",
+    "description": "Performance budgets and regression checks for CLIs from plain YAML: latency, throughput, CPU time, and memory",
+    "homepage": "https://nao1215.github.io/himorime/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/himorime/releases/download/v0.6.1/himorime_0.6.1_windows_amd64.zip",
+            "hash": "a8b26ef61cc7c61b2dd1be1ca01e49d4f3db5396ad691e82e73ccadc47bfd60e"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/himorime/releases/download/v0.6.1/himorime_0.6.1_windows_arm64.zip",
+            "hash": "f294bedeb81da9087ce75bb4cbc56fa5d7dc1e8895fabf43d2a770cf23fe7fb2"
+        }
+    },
+    "bin": "himorime.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/himorime"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/himorime/releases/download/v$version/himorime_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/himorime/releases/download/v$version/himorime_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

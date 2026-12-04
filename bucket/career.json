@@ -1,0 +1,33 @@
+{
+    "version": "0.3.0",
+    "description": "Generate a Japanese \u5c65\u6b74\u66f8 / \u8077\u52d9\u7d4c\u6b74\u66f8 and an English CV as PDF from a single YAML file.",
+    "homepage": "https://github.com/nao1215/career",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/career/releases/download/v0.3.0/career_0.3.0_windows_amd64.zip",
+            "hash": "5bde315fd730199f7837ee872922a1e4f757ded8e09b9259b2ea34315fa8a87a"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/career/releases/download/v0.3.0/career_0.3.0_windows_arm64.zip",
+            "hash": "5f54e5a37241951d8810a192a563bff7b4b297446c62e10610ced53611fecf3a"
+        }
+    },
+    "bin": "career.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/career"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/career/releases/download/v$version/career_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/career/releases/download/v$version/career_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

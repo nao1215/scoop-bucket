@@ -1,0 +1,33 @@
+{
+    "version": "0.28.0",
+    "description": "Create 2D RPGs, visual novels and strategy games with YAML and a CLI. No coding required. Powered by Ebitengine.",
+    "homepage": "https://nao1215.github.io/gozen/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/gozen/releases/download/v0.28.0/gozen_0.28.0_windows_amd64.zip",
+            "hash": "e986f5effe7f967b140dfdcf054e8748a91d3cebd7f887f2cbede000e6c6e804"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/gozen/releases/download/v0.28.0/gozen_0.28.0_windows_arm64.zip",
+            "hash": "902c1a61415fee638320e628fc5534e60c33f566b1db799bdc1c3aad639c6c9e"
+        }
+    },
+    "bin": "gozen.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/gozen"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/gozen/releases/download/v$version/gozen_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/gozen/releases/download/v$version/gozen_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

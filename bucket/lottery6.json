@@ -1,0 +1,48 @@
+{
+    "version": "0.1.1",
+    "description": "A 6-of-43 number lottery played on a phone, with a gyaru who spends her friend's money, for web browsers, Windows, macOS, and Linux",
+    "homepage": "https://nao1215.github.io/lottery6/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/lottery6/releases/download/v0.1.1/lottery6_windows-amd64.zip",
+            "hash": "69aaa64a0252736a645a8df1642f50074333e6586b269e08c43a1abeaf7aea3c",
+            "extract_dir": "lottery6_windows-amd64"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/lottery6/releases/download/v0.1.1/lottery6_windows-arm64.zip",
+            "hash": "acdd1dd094999e9ac4015a7cb61ea08a9fd9cd69ff8303c876fec2bae6805de3",
+            "extract_dir": "lottery6_windows-arm64"
+        }
+    },
+    "bin": [
+        [
+            "gozen-player.exe",
+            "lottery6"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "gozen-player.exe",
+            "lottery6"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/nao1215/lottery6"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/lottery6/releases/download/v$version/lottery6_windows-amd64.zip",
+                "extract_dir": "lottery6_windows-amd64"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/lottery6/releases/download/v$version/lottery6_windows-arm64.zip",
+                "extract_dir": "lottery6_windows-arm64"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "version": "0.6.5",
+    "description": "Measure how closely writing matches a learned author's style. Japanese & English, local-first CLI for LLMs and humans.",
+    "homepage": "https://github.com/nao1215/omokage",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/omokage/releases/download/v0.6.5/omokage_0.6.5_windows_amd64.zip",
+            "hash": "75fa77b37f6107ef96f167d37dbdfa288f7b5d49cda193fad675536da41b3504"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/omokage/releases/download/v0.6.5/omokage_0.6.5_windows_arm64.zip",
+            "hash": "2489d082f08e4ca15afc80c31274dc6b6f18b2c25fdec3e30b132024c5b1b19e"
+        }
+    },
+    "bin": "omokage.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/omokage"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/omokage/releases/download/v$version/omokage_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/omokage/releases/download/v$version/omokage_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

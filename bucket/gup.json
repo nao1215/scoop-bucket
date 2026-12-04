@@ -1,0 +1,33 @@
+{
+    "version": "1.12.2",
+    "description": "Fast manager for Go-installed binaries in $GOBIN: update, export/import, and migrate toolsets across machines",
+    "homepage": "https://nao1215.github.io/gup/",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nao1215/gup/releases/download/v1.12.2/gup_1.12.2_windows_amd64.zip",
+            "hash": "4797f85b6e7ba0c777cd009e3f533b1cd65e1a28faa0ca13f3ac05f7021614bc"
+        },
+        "arm64": {
+            "url": "https://github.com/nao1215/gup/releases/download/v1.12.2/gup_1.12.2_windows_arm64.zip",
+            "hash": "e18a94636b5bc9e7afd0d618d467e9c2bd2c9adfca1195786a43c6356bfdcbda"
+        }
+    },
+    "bin": "gup.exe",
+    "checkver": {
+        "github": "https://github.com/nao1215/gup"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nao1215/gup/releases/download/v$version/gup_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nao1215/gup/releases/download/v$version/gup_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
