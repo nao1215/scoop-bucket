@@ -35,12 +35,13 @@ jobs:
       - name: Install every app
         shell: pwsh
         run: |
-          scoop bucket add nao1215 "$env:GITHUB_WORKSPACE"
           $failed = @()
           foreach ($m in Get-ChildItem bucket\*.json) {
             $app = $m.BaseName
             $manifest = Get-Content $m -Raw | ConvertFrom-Json
-            scoop install "nao1215/$app"
+            # From the manifest file itself: "scoop bucket add" takes only
+            # a Git URL, not this checkout.
+            scoop install $m.FullName
             # Each bin entry is a path, or [path, alias]: the alias is the
             # command, otherwise the file name without .exe.
             $commands = foreach ($b in @($manifest.bin)) {
