@@ -1,16 +1,16 @@
 {
-    "version": "0.33.1",
+    "version": "0.33.2",
     "description": "Tests CLI behavior from plain YAML: exit codes, output, files, snapshots, and interactive terminals (PTY/TUI)",
     "homepage": "https://nao1215.github.io/atago/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/atago/releases/download/v0.33.1/atago_0.33.1_windows_amd64.zip",
-            "hash": "ebae7d5348e2a4fc143de6cc8b3fdc023e66333777c3d14b474a028166daac9e"
+            "url": "https://github.com/nao1215/atago/releases/download/v0.33.2/atago_0.33.2_windows_amd64.zip",
+            "hash": "23159da50aac4b9df7fa99273b0d39452083229278fbe5763f72d21ea0bf9dd1"
         },
         "arm64": {
-            "url": "https://github.com/nao1215/atago/releases/download/v0.33.1/atago_0.33.1_windows_arm64.zip",
-            "hash": "e71ab235ea7d0242b5cd52034795af1bdb4910af83f38bef2c0e31f9852ad1c2"
+            "url": "https://github.com/nao1215/atago/releases/download/v0.33.2/atago_0.33.2_windows_arm64.zip",
+            "hash": "671f73779e3538d2267ecac9782903b3f53373e99f5ea34591fe7ebd6313b9c8"
         }
     },
     "bin": "atago.exe",
