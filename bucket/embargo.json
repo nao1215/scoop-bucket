@@ -1,16 +1,16 @@
 {
-    "version": "0.21.1",
+    "version": "0.22.0",
     "description": "Mask secrets and personal data in Go logs, JSON and text. A library and a command-line filter, zero dependencies, cross-platform.",
     "homepage": "https://nao1215.github.io/embargo/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/embargo/releases/download/v0.21.1/embargo_0.21.1_windows_amd64.zip",
-            "hash": "ad694ced1210bb01bfe02e4a1a8616d4057ed9950b5ef8fbb9abb6099a57cb12"
+            "url": "https://github.com/nao1215/embargo/releases/download/v0.22.0/embargo_0.22.0_windows_amd64.zip",
+            "hash": "8475af2a8355e308286bec145b16070d463d580ccbd6089926b3169c8cb5e42c"
         },
         "arm64": {
-            "url": "https://github.com/nao1215/embargo/releases/download/v0.21.1/embargo_0.21.1_windows_arm64.zip",
-            "hash": "12e6b5cdeb6f5dcba677d6106adf71adfeffc5424243969847e74eb0e280526d"
+            "url": "https://github.com/nao1215/embargo/releases/download/v0.22.0/embargo_0.22.0_windows_arm64.zip",
+            "hash": "edaa1b7a5c199eeb0eb5497f1deaca9cc8d2e77912dad100ccdfcb245adb84ea"
         }
     },
     "bin": "embargo.exe",
