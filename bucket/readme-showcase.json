@@ -1,16 +1,16 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "Generates a showcase of your repositories for a GitHub profile README.",
     "homepage": "https://github.com/nao1215/action-readme-showcase",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/action-readme-showcase/releases/download/v0.6.0/readme-showcase_0.6.0_windows_amd64.zip",
-            "hash": "e2562e5c7448142b2f4ccf1b08c355aa732584f2276c319df81ed911430cc1d9"
+            "url": "https://github.com/nao1215/action-readme-showcase/releases/download/v0.7.0/readme-showcase_0.7.0_windows_amd64.zip",
+            "hash": "0bd4fcd922e93f4493ff51aa4291e028e4f8f657ee13bb839e1b94fe1960eb43"
         },
         "arm64": {
-            "url": "https://github.com/nao1215/action-readme-showcase/releases/download/v0.6.0/readme-showcase_0.6.0_windows_arm64.zip",
-            "hash": "f0327358a2a9834ffd56d0028edf9dcf1538d259d58055f564588f78ee820c34"
+            "url": "https://github.com/nao1215/action-readme-showcase/releases/download/v0.7.0/readme-showcase_0.7.0_windows_arm64.zip",
+            "hash": "b7545804112a3be4499286e89b44245b8faec6997fbf12ab6c1d23bec292845f"
         }
     },
     "bin": "readme-showcase.exe",
