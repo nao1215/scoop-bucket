@@ -1,16 +1,16 @@
 {
-    "version": "0.7.1",
+    "version": "0.7.2",
     "description": "Fast mutation testing for Go, built to run on every pull request",
     "homepage": "https://nao1215.github.io/gomagi/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/gomagi/releases/download/v0.7.1/gomagi_0.7.1_windows_amd64.zip",
-            "hash": "4f0a4c71335fed7c2f19890f5582d19f8d949b0142d765ce61414324f42b9f10"
+            "url": "https://github.com/nao1215/gomagi/releases/download/v0.7.2/gomagi_0.7.2_windows_amd64.zip",
+            "hash": "266acb9e095cff04fd03f1f80eb274eedde92e67ab8b0c65e154b988c8742e63"
         },
         "arm64": {
-            "url": "https://github.com/nao1215/gomagi/releases/download/v0.7.1/gomagi_0.7.1_windows_arm64.zip",
-            "hash": "34739b76c368f1b7a44eb4ab98f2763c96bbbb90378f12b489c53b780b4cb7f5"
+            "url": "https://github.com/nao1215/gomagi/releases/download/v0.7.2/gomagi_0.7.2_windows_arm64.zip",
+            "hash": "fa6739a1ec25ff48b1c40c3c46e1ff15f34ea952cae1c84f0933decefa7f4e03"
         }
     },
     "bin": "gomagi.exe",
