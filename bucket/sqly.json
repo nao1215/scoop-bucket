@@ -1,16 +1,16 @@
 {
-    "version": "1.8.1",
-    "description": "executes SQL against CSV, TSV, LTSV, JSON, JSONL, Parquet, Microsoft Excel\u2122 , ACH, and Fedwire files with shell.",
+    "version": "1.8.2",
+    "description": "executes SQL against CSV, TSV, LTSV, JSON, JSONL, Parquet, Microsoft Excel™ , ACH, and Fedwire files with shell.",
     "homepage": "https://nao1215.github.io/sqly/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/sqly/releases/download/v1.8.1/sqly_1.8.1_windows_amd64.zip",
-            "hash": "ae4e6d5ad90b91af397226841d769533969874e2526118c6c94eee4a51719e86"
+            "url": "https://github.com/nao1215/sqly/releases/download/v1.8.2/sqly_1.8.2_windows_amd64.zip",
+            "hash": "4be8e5af32bc106210a995bfc7a0f656b830afd850c5476c34af8fde1bc6e198"
         },
         "arm64": {
-            "url": "https://github.com/nao1215/sqly/releases/download/v1.8.1/sqly_1.8.1_windows_arm64.zip",
-            "hash": "edfad556106b2d6214c49b65d2aa6730f5efdbb26923f3f27db38f33553e3f3d"
+            "url": "https://github.com/nao1215/sqly/releases/download/v1.8.2/sqly_1.8.2_windows_arm64.zip",
+            "hash": "daa61472a7df0ed39ab264664675bb975da96f8cd72407df24efcb6ed121ceb2"
         }
     },
     "bin": "sqly.exe",
