@@ -1,16 +1,16 @@
 {
-    "version": "0.2.7",
+    "version": "0.3.0",
     "description": "investigating tool the Dark Web",
     "homepage": "https://github.com/nao1215/onionscan",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/onionscan/releases/download/v0.2.7/onionscan_0.2.7_windows_amd64.zip",
-            "hash": "1c834d7ff75a1a13e8c20b063a3d4a4cb8559be40353cecee86a23d3eca0592a"
+            "url": "https://github.com/nao1215/onionscan/releases/download/v0.3.0/onionscan_0.3.0_windows_amd64.zip",
+            "hash": "0f35ddaee0d701df922158a08a9eb9d005c4c50491d482951f9dee9396bafa0f"
         },
         "arm64": {
-            "url": "https://github.com/nao1215/onionscan/releases/download/v0.2.7/onionscan_0.2.7_windows_arm64.zip",
-            "hash": "a84b4611ec7a3a5cd0bffcbda30a6e015d600bbfab631d57a68dd8fccf285624"
+            "url": "https://github.com/nao1215/onionscan/releases/download/v0.3.0/onionscan_0.3.0_windows_arm64.zip",
+            "hash": "471e1e4030bf601ce414538f2698e1e94bbc9d8d3f51f9eae725cac54a367f24"
         }
     },
     "bin": "onionscan.exe",
