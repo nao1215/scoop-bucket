@@ -1,12 +1,12 @@
 {
-    "version": "0.21.0",
+    "version": "0.21.1",
     "description": "Bluesky client for the terminal, with pictures and videos inline.",
     "homepage": "https://nao1215.github.io/social-terminal-clients/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/social-terminal-clients/releases/download/v0.21.0/bsky-v0.21.0-x86_64-pc-windows-msvc.zip",
-            "hash": "525df1717de36a59af7f203416f54a4b7f5478fe2abcf59e94db4b9c0d4f047a"
+            "url": "https://github.com/nao1215/social-terminal-clients/releases/download/v0.21.1/bsky-v0.21.1-x86_64-pc-windows-msvc.zip",
+            "hash": "5fd1fa40d7715a2047203d10bcb2042c31793a66baf2cf9102f7acfd9cc68534"
         }
     },
     "bin": "bsky.exe",
