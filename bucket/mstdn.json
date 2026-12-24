@@ -1,12 +1,12 @@
 {
-    "version": "0.21.0",
+    "version": "0.21.1",
     "description": "Mastodon client for the terminal, with pictures and videos inline.",
     "homepage": "https://nao1215.github.io/social-terminal-clients/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/social-terminal-clients/releases/download/v0.21.0/mstdn-v0.21.0-x86_64-pc-windows-msvc.zip",
-            "hash": "b413b50937420e38010564205ea34017afce8fdecee3f20a39c1e9472ae71189"
+            "url": "https://github.com/nao1215/social-terminal-clients/releases/download/v0.21.1/mstdn-v0.21.1-x86_64-pc-windows-msvc.zip",
+            "hash": "eb05799de196c4686d2b32b4ca15310dfa1885c6d920ef087cbec601f4ebf309"
         }
     },
     "bin": "mstdn.exe",
