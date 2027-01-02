@@ -1,18 +1,18 @@
 {
-    "version": "0.27.0",
+    "version": "0.28.0",
     "description": "Fast viewer for huge folders of pictures and videos. Watch up to four at once. Linux, Windows and macOS.",
     "homepage": "https://github.com/nao1215/rosier",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/rosier/releases/download/v0.27.0/rosier-v0.27.0-x86_64-pc-windows-msvc.zip",
-            "hash": "91736d0a8b747654eed68b54910a959c9915fdaa602c781d479058ffdd96c518",
-            "extract_dir": "rosier-v0.27.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/nao1215/rosier/releases/download/v0.28.0/rosier-v0.28.0-x86_64-pc-windows-msvc.zip",
+            "hash": "7dbe67637cbfa6ae0f2c01b23318bcad03bbb66254d1b7c4a75506b71f61a3ad",
+            "extract_dir": "rosier-v0.28.0-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/nao1215/rosier/releases/download/v0.27.0/rosier-v0.27.0-aarch64-pc-windows-msvc.zip",
-            "hash": "d0e85a9dec9a430ecfb72d38a5dc474a6de7d66a81466f0a233d7ef8dc4ae332",
-            "extract_dir": "rosier-v0.27.0-aarch64-pc-windows-msvc"
+            "url": "https://github.com/nao1215/rosier/releases/download/v0.28.0/rosier-v0.28.0-aarch64-pc-windows-msvc.zip",
+            "hash": "15b6ffa5ef1bf2ad3ba847329aeb6e79c2af9717dd9d97dc22723ce33659716c",
+            "extract_dir": "rosier-v0.28.0-aarch64-pc-windows-msvc"
         }
     },
     "bin": "rosier.exe",
